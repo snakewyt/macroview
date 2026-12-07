@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T02:01:59",
+  "updated_at": "2026-12-07T09:53:27",
   "china_core": {
     "cn_pmi_official": {
       "value": 49.4,
@@ -43,35 +43,35 @@
       "date_6m": "2026年04月份"
     },
     "cn_10y_yield": {
-      "value": 1.5578,
-      "date": "2026-12-03",
+      "value": 1.558,
+      "date": "2026-12-04",
       "source": "东方财富"
     },
     "hs300_pe": {
-      "value": 29.7,
-      "date": "2026-12-03",
+      "value": 28.84,
+      "date": "2026-12-07",
       "source": "乐咕乐股"
     },
     "cn_repo_gc001": {
-      "value": 1.195,
-      "date": "2026-12-04",
+      "value": 1.015,
+      "date": "2026-12-07",
       "source": "上交所"
     }
   },
   "global_macro": {
     "us_10y_yield": {
-      "value": 5.08,
-      "date": "2026-12-03",
+      "value": 5.01,
+      "date": "2026-12-04",
       "source": "东方财富"
     },
     "us_2y_yield": {
-      "value": 4.86,
-      "date": "2026-12-03",
+      "value": 4.79,
+      "date": "2026-12-04",
       "source": "东方财富"
     },
     "on_rrp_balance": {
-      "value": 940000000.0,
-      "date": "2026-12-03",
+      "value": 504000000.0,
+      "date": "2026-12-04",
       "source": "纽约联储"
     },
     "us_core_pce_yy": {
@@ -105,8 +105,8 @@
   },
   "assets": {
     "us_10y_yield": {
-      "value": 5.08,
-      "date": "2026-12-03",
+      "value": 5.01,
+      "date": "2026-12-04",
       "source": "东方财富"
     },
     "spx": {
@@ -141,20 +141,20 @@
     },
     "btc_usd": null,
     "nasdaq": {
-      "value": 24773.02,
-      "date": "2026-12-04",
+      "value": 24186.78,
+      "date": "2026-12-05",
       "source": "新浪财经"
     }
   },
   "risk_monitor": {
     "vix": {
-      "value": 18.38,
-      "date": "2026-12-02",
+      "value": 21.67,
+      "date": "2026-12-04",
       "source": "芝加哥期权交易所"
     },
     "move_idx": {
-      "value": 92.72,
-      "date": "2026-12-03",
+      "value": 90.43,
+      "date": "2026-12-04",
       "source": "雅虎财经"
     },
     "cn_vix": {
@@ -164,12 +164,12 @@
     },
     "hy_spread_oas": {
       "value": 348.0,
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "source": "ICE BofA"
     },
     "ted_spread": {
-      "value": 12.0,
-      "date": "2026-12-02",
+      "value": -14.0,
+      "date": "2026-12-03",
       "source": "美联储票据减国债"
     }
   }
