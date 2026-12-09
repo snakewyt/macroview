@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T11:53:35",
+  "updated_at": "2026-12-09T12:51:57",
   "china_core": {
     "cn_pmi_official": {
       "value": 49.4,
@@ -7,13 +7,13 @@
       "source": "东方财富"
     },
     "cn_cpi_yy": {
-      "value": 0.7,
-      "date": "2026年10月份",
+      "value": 0.6,
+      "date": "2026年11月份",
       "source": "东方财富"
     },
     "cn_ppi_yy": {
-      "value": 5.7,
-      "date": "2026年10月份",
+      "value": 5.3,
+      "date": "2026年11月份",
       "source": "东方财富"
     },
     "cn_lpr_1y": {
@@ -43,35 +43,35 @@
       "date_6m": "2026年04月份"
     },
     "cn_10y_yield": {
-      "value": 1.5484,
-      "date": "2026-12-07",
+      "value": 1.5461,
+      "date": "2026-12-08",
       "source": "东方财富"
     },
     "hs300_pe": {
-      "value": 29.38,
-      "date": "2026-12-08",
+      "value": 29.18,
+      "date": "2026-12-09",
       "source": "乐咕乐股"
     },
     "cn_repo_gc001": {
-      "value": 0.95,
-      "date": "2026-12-08",
+      "value": 1.425,
+      "date": "2026-12-09",
       "source": "上交所"
     }
   },
   "global_macro": {
     "us_10y_yield": {
       "value": 5.01,
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source": "东方财富"
     },
     "us_2y_yield": {
-      "value": 4.79,
-      "date": "2026-12-07",
+      "value": 4.83,
+      "date": "2026-12-08",
       "source": "东方财富"
     },
     "on_rrp_balance": {
-      "value": 686000000.0,
-      "date": "2026-12-07",
+      "value": 481000000.0,
+      "date": "2026-12-08",
       "source": "纽约联储"
     },
     "us_core_pce_yy": {
@@ -88,8 +88,8 @@
   },
   "fx_liquidity": {
     "dxy_idx": {
-      "value": 104.92,
-      "date": "2026-12-08",
+      "value": 104.69,
+      "date": "2026-12-09",
       "source": "东方财富"
     },
     "usd_cnh": {
@@ -106,32 +106,32 @@
   "assets": {
     "us_10y_yield": {
       "value": 5.01,
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source": "东方财富"
     },
     "spx": {
-      "value": 7222.54,
-      "date": "2026-12-08",
+      "value": 7257.08,
+      "date": "2026-12-09",
       "source": "东方财富"
     },
     "hs300": {
-      "value": 4013.84,
-      "date": "2026-12-08",
+      "value": 3995.85,
+      "date": "2026-12-09",
       "source": "东方财富"
     },
     "hsi": {
-      "value": 22552.78,
-      "date": "2026-12-08",
+      "value": 22443.29,
+      "date": "2026-12-09",
       "source": "东方财富"
     },
     "nk225": {
-      "value": 60012.33,
-      "date": "2026-12-08",
+      "value": 59354.99,
+      "date": "2026-12-09",
       "source": "东方财富"
     },
     "gold_spot": {
-      "value": 3806.2,
-      "date": "2026-12-08",
+      "value": 3800.3,
+      "date": "2026-12-09",
       "source": "东方财富"
     },
     "wti_oil": {
@@ -141,20 +141,20 @@
     },
     "btc_usd": null,
     "nasdaq": {
-      "value": 23826.04,
-      "date": "2026-12-08",
+      "value": 24026.1,
+      "date": "2026-12-09",
       "source": "新浪财经"
     }
   },
   "risk_monitor": {
     "vix": {
-      "value": 23.26,
-      "date": "2026-12-07",
+      "value": 21.83,
+      "date": "2026-12-08",
       "source": "芝加哥期权交易所"
     },
     "move_idx": {
-      "value": 94.25,
-      "date": "2026-12-07",
+      "value": 93.51,
+      "date": "2026-12-08",
       "source": "雅虎财经"
     },
     "cn_vix": {
@@ -163,13 +163,13 @@
       "source": "50ETF期权"
     },
     "hy_spread_oas": {
-      "value": 355.0,
-      "date": "2026-12-04",
+      "value": 363.0,
+      "date": "2026-12-07",
       "source": "ICE BofA"
     },
     "ted_spread": {
-      "value": -11.0,
-      "date": "2026-12-04",
+      "value": -13.0,
+      "date": "2026-12-07",
       "source": "美联储票据减国债"
     }
   }
