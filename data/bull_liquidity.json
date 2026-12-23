@@ -19,7 +19,7 @@
       "name": "政策利率转入下行",
       "status": "met",
       "rule": "一年期 LPR 六个月下行，或 LPR 不再上调且 10 年国债收益率三个月下行至少 10bp",
-      "detail": "一年期 LPR 3.00% → 3.00%。10 年国债 1.68% → 1.51%。",
+      "detail": "一年期 LPR 3.00% → 3.00%。10 年国债 1.68% → 1.52%。",
       "value": 3.0,
       "unit": "%"
     },
@@ -69,8 +69,8 @@
       "name": "增量资金渠道",
       "status": "met",
       "rule": "两融余额一个月上升",
-      "detail": "两融余额 11208亿 → 11566亿",
-      "value": 1156648561287.0,
+      "detail": "两融余额 11208亿 → 11514亿",
+      "value": 1151441495267.0,
       "unit": ""
     },
     {
@@ -79,15 +79,15 @@
       "name": "信贷回升且盈利跟上",
       "status": "unmet",
       "rule": "信贷同比三个月上升至少 0.3 个百分点，且工业企业利润同比转正并高于三个月前",
-      "detail": "新增人民币贷款12个月滚动同比。信贷同比三个月变化 -3.88 个百分点（截至 2026-11-01）。工业企业利润未取到。",
+      "detail": "新增人民币贷款12个月滚动同比。信贷同比三个月变化 -3.88 个百分点（截至 2026-11-01）。工业企业利润同比 17.60% → 16.00%。",
       "value": -3.8812,
       "unit": "pct"
     }
   ],
   "bear": {
     "stage": "条件未齐",
-    "stage_detail": "尚未满足：剩余流动性转紧、利率不再向下、宽松中断、钱紧、信用在掉、没有新的宽松、M1 见顶回落、增量资金撤出、信用下滑且盈利跟着掉",
-    "met_count": 0,
+    "stage_detail": "尚未满足：剩余流动性转紧、利率不再向下、宽松中断、钱紧、信用在掉、没有新的宽松、M1 见顶回落、增量资金撤出",
+    "met_count": 1,
     "conditions": [
       {
         "id": 1,
@@ -105,7 +105,7 @@
         "name": "利率不再向下",
         "status": "unmet",
         "rule": "一年期 LPR 六个月上行，或 LPR 不再下调且 10 年国债三个月上行至少 10bp",
-        "detail": "一年期 LPR 3.00% → 3.00%。10 年国债 1.68% → 1.51%。",
+        "detail": "一年期 LPR 3.00% → 3.00%。10 年国债 1.68% → 1.52%。",
         "value": 3.0,
         "unit": "%"
       },
@@ -155,17 +155,17 @@
         "name": "增量资金撤出",
         "status": "unmet",
         "rule": "两融余额一个月下降，或 GC001 不低于 3.0%（近5日均值不低于 2.5%）",
-        "detail": "两融余额 11208亿 → 11566亿；GC001 1.130%。",
-        "value": 1.13,
+        "detail": "两融余额 11208亿 → 11514亿；GC001 1.465%。",
+        "value": 1.465,
         "unit": ""
       },
       {
         "id": 8,
         "group": "主跌",
         "name": "信用下滑且盈利跟着掉",
-        "status": "partial",
+        "status": "met",
         "rule": "信贷同比三个月下降至少 0.3 个百分点，且工业企业利润同比转负或低于三个月前",
-        "detail": "新增人民币贷款12个月滚动同比。信贷同比三个月变化 -3.88 个百分点（截至 2026-11-01）。工业企业利润未取到。",
+        "detail": "新增人民币贷款12个月滚动同比。信贷同比三个月变化 -3.88 个百分点（截至 2026-11-01）。工业企业利润同比 17.60% → 16.00%。",
         "value": -3.8812,
         "unit": "pct"
       }
@@ -231,15 +231,15 @@
     {
       "date": "2019-06",
       "bull_met": 3,
-      "bear_met": 1,
+      "bear_met": 2,
       "bull_stage": "条件未齐",
-      "bear_stage": "信用先缩",
+      "bear_stage": "条件未齐",
       "hs300": null
     },
     {
       "date": "2019-07",
       "bull_met": 4,
-      "bear_met": 0,
+      "bear_met": 1,
       "bull_stage": "条件未齐",
       "bear_stage": "条件未齐",
       "hs300": null
@@ -247,7 +247,7 @@
     {
       "date": "2019-08",
       "bull_met": 3,
-      "bear_met": 0,
+      "bear_met": 1,
       "bull_stage": "条件未齐",
       "bear_stage": "条件未齐",
       "hs300": null
@@ -255,15 +255,15 @@
     {
       "date": "2019-09",
       "bull_met": 4,
-      "bear_met": 1,
+      "bear_met": 2,
       "bull_stage": "条件未齐",
-      "bear_stage": "信用先缩",
+      "bear_stage": "条件未齐",
       "hs300": null
     },
     {
       "date": "2019-10",
       "bull_met": 5,
-      "bear_met": 0,
+      "bear_met": 1,
       "bull_stage": "条件未齐",
       "bear_stage": "条件未齐",
       "hs300": null
@@ -271,7 +271,7 @@
     {
       "date": "2019-11",
       "bull_met": 5,
-      "bear_met": 0,
+      "bear_met": 1,
       "bull_stage": "条件未齐",
       "bear_stage": "条件未齐",
       "hs300": null
@@ -279,7 +279,7 @@
     {
       "date": "2019-12",
       "bull_met": 5,
-      "bear_met": 0,
+      "bear_met": 1,
       "bull_stage": "条件未齐",
       "bear_stage": "条件未齐",
       "hs300": null
@@ -287,15 +287,15 @@
     {
       "date": "2020-01",
       "bull_met": 4,
-      "bear_met": 1,
+      "bear_met": 2,
       "bull_stage": "条件未齐",
-      "bear_stage": "信用先缩",
+      "bear_stage": "条件未齐",
       "hs300": null
     },
     {
       "date": "2020-02",
       "bull_met": 5,
-      "bear_met": 0,
+      "bear_met": 1,
       "bull_stage": "条件未齐",
       "bear_stage": "条件未齐",
       "hs300": null
@@ -303,7 +303,7 @@
     {
       "date": "2020-03",
       "bull_met": 5,
-      "bear_met": 0,
+      "bear_met": 1,
       "bull_stage": "条件未齐",
       "bear_stage": "条件未齐",
       "hs300": null
@@ -358,39 +358,39 @@
     },
     {
       "date": "2020-10",
-      "bull_met": 2,
+      "bull_met": 3,
       "bear_met": 1,
-      "bull_stage": "信用接棒",
+      "bull_stage": "条件未齐",
       "bear_stage": "条件未齐",
       "hs300": null
     },
     {
       "date": "2020-11",
-      "bull_met": 2,
+      "bull_met": 3,
       "bear_met": 1,
-      "bull_stage": "信用接棒",
+      "bull_stage": "条件未齐",
       "bear_stage": "条件未齐",
       "hs300": null
     },
     {
       "date": "2020-12",
-      "bull_met": 2,
+      "bull_met": 3,
       "bear_met": 1,
-      "bull_stage": "信用接棒",
+      "bull_stage": "条件未齐",
       "bear_stage": "条件未齐",
       "hs300": null
     },
     {
       "date": "2021-01",
-      "bull_met": 2,
+      "bull_met": 3,
       "bear_met": 1,
-      "bull_stage": "信用接棒",
+      "bull_stage": "条件未齐",
       "bear_stage": "条件未齐",
       "hs300": null
     },
     {
       "date": "2021-02",
-      "bull_met": 1,
+      "bull_met": 2,
       "bear_met": 2,
       "bull_stage": "条件未齐",
       "bear_stage": "条件未齐",
@@ -415,87 +415,87 @@
     {
       "date": "2021-05",
       "bull_met": 1,
-      "bear_met": 4,
+      "bear_met": 5,
       "bull_stage": "条件未齐",
-      "bear_stage": "信用先缩",
+      "bear_stage": "主跌条件",
       "hs300": null
     },
     {
       "date": "2021-06",
       "bull_met": 1,
-      "bear_met": 4,
+      "bear_met": 5,
       "bull_stage": "条件未齐",
-      "bear_stage": "信用先缩",
+      "bear_stage": "主跌条件",
       "hs300": null
     },
     {
       "date": "2021-07",
       "bull_met": 1,
-      "bear_met": 3,
+      "bear_met": 4,
       "bull_stage": "条件未齐",
-      "bear_stage": "信用先缩",
+      "bear_stage": "主跌条件",
       "hs300": null
     },
     {
       "date": "2021-08",
       "bull_met": 1,
-      "bear_met": 3,
+      "bear_met": 4,
       "bull_stage": "条件未齐",
-      "bear_stage": "信用先缩",
+      "bear_stage": "主跌条件",
       "hs300": null
     },
     {
       "date": "2021-09",
       "bull_met": 1,
-      "bear_met": 3,
+      "bear_met": 4,
       "bull_stage": "条件未齐",
-      "bear_stage": "信用先缩",
+      "bear_stage": "主跌条件",
       "hs300": null
     },
     {
       "date": "2021-10",
       "bull_met": 1,
-      "bear_met": 3,
+      "bear_met": 4,
       "bull_stage": "条件未齐",
-      "bear_stage": "信用先缩",
+      "bear_stage": "主跌条件",
       "hs300": null
     },
     {
       "date": "2021-11",
       "bull_met": 1,
-      "bear_met": 3,
+      "bear_met": 4,
       "bull_stage": "条件未齐",
-      "bear_stage": "信用先缩",
+      "bear_stage": "主跌条件",
       "hs300": null
     },
     {
       "date": "2021-12",
       "bull_met": 2,
-      "bear_met": 3,
+      "bear_met": 4,
       "bull_stage": "条件未齐",
-      "bear_stage": "信用先缩",
+      "bear_stage": "主跌条件",
       "hs300": null
     },
     {
       "date": "2022-01",
       "bull_met": 2,
-      "bear_met": 3,
+      "bear_met": 4,
       "bull_stage": "条件未齐",
-      "bear_stage": "信用先缩",
+      "bear_stage": "主跌条件",
       "hs300": null
     },
     {
       "date": "2022-02",
       "bull_met": 3,
-      "bear_met": 2,
+      "bear_met": 3,
       "bull_stage": "条件未齐",
-      "bear_stage": "信用先缩",
+      "bear_stage": "主跌条件",
       "hs300": null
     },
     {
       "date": "2022-03",
       "bull_met": 5,
-      "bear_met": 0,
+      "bear_met": 1,
       "bull_stage": "条件未齐",
       "bear_stage": "条件未齐",
       "hs300": null
@@ -503,7 +503,7 @@
     {
       "date": "2022-04",
       "bull_met": 5,
-      "bear_met": 0,
+      "bear_met": 1,
       "bull_stage": "条件未齐",
       "bear_stage": "条件未齐",
       "hs300": null
@@ -615,63 +615,63 @@
     {
       "date": "2023-06",
       "bull_met": 3,
-      "bear_met": 1,
+      "bear_met": 2,
       "bull_stage": "条件未齐",
-      "bear_stage": "信用先缩",
+      "bear_stage": "条件未齐",
       "hs300": null
     },
     {
       "date": "2023-07",
       "bull_met": 3,
-      "bear_met": 1,
+      "bear_met": 2,
       "bull_stage": "条件未齐",
-      "bear_stage": "信用先缩",
+      "bear_stage": "条件未齐",
       "hs300": null
     },
     {
       "date": "2023-08",
       "bull_met": 3,
-      "bear_met": 1,
+      "bear_met": 2,
       "bull_stage": "条件未齐",
-      "bear_stage": "信用先缩",
+      "bear_stage": "条件未齐",
       "hs300": null
     },
     {
       "date": "2023-09",
       "bull_met": 4,
-      "bear_met": 1,
+      "bear_met": 2,
       "bull_stage": "条件未齐",
-      "bear_stage": "信用先缩",
+      "bear_stage": "条件未齐",
       "hs300": null
     },
     {
       "date": "2023-10",
       "bull_met": 4,
-      "bear_met": 1,
+      "bear_met": 2,
       "bull_stage": "条件未齐",
-      "bear_stage": "信用先缩",
+      "bear_stage": "条件未齐",
       "hs300": null
     },
     {
       "date": "2023-11",
       "bull_met": 4,
-      "bear_met": 1,
+      "bear_met": 2,
       "bull_stage": "条件未齐",
-      "bear_stage": "信用先缩",
+      "bear_stage": "条件未齐",
       "hs300": null
     },
     {
       "date": "2023-12",
       "bull_met": 3,
-      "bear_met": 1,
+      "bear_met": 2,
       "bull_stage": "条件未齐",
-      "bear_stage": "信用先缩",
+      "bear_stage": "条件未齐",
       "hs300": null
     },
     {
       "date": "2024-01",
       "bull_met": 4,
-      "bear_met": 0,
+      "bear_met": 1,
       "bull_stage": "条件未齐",
       "bear_stage": "条件未齐",
       "hs300": null
@@ -703,47 +703,47 @@
     {
       "date": "2024-05",
       "bull_met": 4,
-      "bear_met": 1,
+      "bear_met": 2,
       "bull_stage": "条件未齐",
-      "bear_stage": "信用先缩",
+      "bear_stage": "条件未齐",
       "hs300": null
     },
     {
       "date": "2024-06",
       "bull_met": 3,
-      "bear_met": 2,
+      "bear_met": 3,
       "bull_stage": "条件未齐",
-      "bear_stage": "信用先缩",
+      "bear_stage": "条件未齐",
       "hs300": null
     },
     {
       "date": "2024-07",
       "bull_met": 3,
-      "bear_met": 2,
+      "bear_met": 3,
       "bull_stage": "条件未齐",
-      "bear_stage": "信用先缩",
+      "bear_stage": "条件未齐",
       "hs300": null
     },
     {
       "date": "2024-08",
       "bull_met": 3,
-      "bear_met": 2,
+      "bear_met": 3,
       "bull_stage": "条件未齐",
-      "bear_stage": "信用先缩",
+      "bear_stage": "条件未齐",
       "hs300": null
     },
     {
       "date": "2024-09",
       "bull_met": 5,
-      "bear_met": 1,
+      "bear_met": 2,
       "bull_stage": "条件未齐",
-      "bear_stage": "信用先缩",
+      "bear_stage": "条件未齐",
       "hs300": null
     },
     {
       "date": "2024-10",
       "bull_met": 6,
-      "bear_met": 0,
+      "bear_met": 1,
       "bull_stage": "资金进场",
       "bear_stage": "条件未齐",
       "hs300": null
@@ -751,7 +751,7 @@
     {
       "date": "2024-11",
       "bull_met": 6,
-      "bear_met": 0,
+      "bear_met": 1,
       "bull_stage": "资金进场",
       "bear_stage": "条件未齐",
       "hs300": null
@@ -759,7 +759,7 @@
     {
       "date": "2024-12",
       "bull_met": 5,
-      "bear_met": 0,
+      "bear_met": 1,
       "bull_stage": "条件未齐",
       "bear_stage": "条件未齐",
       "hs300": null
@@ -767,7 +767,7 @@
     {
       "date": "2025-01",
       "bull_met": 4,
-      "bear_met": 1,
+      "bear_met": 2,
       "bull_stage": "条件未齐",
       "bear_stage": "条件未齐",
       "hs300": null
@@ -782,17 +782,17 @@
     },
     {
       "date": "2025-03",
-      "bull_met": 4,
+      "bull_met": 5,
       "bear_met": 0,
-      "bull_stage": "信用接棒",
+      "bull_stage": "条件未齐",
       "bear_stage": "条件未齐",
       "hs300": null
     },
     {
       "date": "2025-04",
-      "bull_met": 4,
+      "bull_met": 5,
       "bear_met": 1,
-      "bull_stage": "信用接棒",
+      "bull_stage": "主升条件",
       "bear_stage": "条件未齐",
       "hs300": null
     },
@@ -822,9 +822,9 @@
     },
     {
       "date": "2025-08",
-      "bull_met": 5,
+      "bull_met": 6,
       "bear_met": 0,
-      "bull_stage": "信用接棒",
+      "bull_stage": "主升条件",
       "bear_stage": "条件未齐",
       "hs300": null
     },
@@ -870,9 +870,9 @@
     },
     {
       "date": "2026-02",
-      "bull_met": 2,
+      "bull_met": 3,
       "bear_met": 1,
-      "bull_stage": "信用接棒",
+      "bull_stage": "主升条件",
       "bear_stage": "条件未齐",
       "hs300": null
     },
@@ -911,37 +911,37 @@
     {
       "date": "2026-07",
       "bull_met": 1,
-      "bear_met": 2,
+      "bear_met": 3,
       "bull_stage": "条件未齐",
-      "bear_stage": "信用先缩",
+      "bear_stage": "条件未齐",
       "hs300": null
     },
     {
       "date": "2026-08",
       "bull_met": 2,
-      "bear_met": 1,
+      "bear_met": 2,
       "bull_stage": "条件未齐",
-      "bear_stage": "信用先缩",
+      "bear_stage": "条件未齐",
       "hs300": null
     },
     {
       "date": "2026-09",
       "bull_met": 1,
-      "bear_met": 2,
+      "bear_met": 3,
       "bull_stage": "条件未齐",
-      "bear_stage": "信用先缩",
+      "bear_stage": "条件未齐",
       "hs300": null
     },
     {
       "date": "2026-10",
       "bull_met": 2,
-      "bear_met": 1,
+      "bear_met": 2,
       "bull_stage": "条件未齐",
       "bear_stage": "条件未齐",
       "hs300": null
     }
   ],
-  "updated_at": "2026-12-22T07:38:57",
+  "updated_at": "2026-12-23T07:19:46",
   "source": "国家统计局 / 中国货币网 / 中债 / 交易所",
   "notes": {
     "credit_name": "新增人民币贷款12个月滚动同比",
@@ -950,7 +950,7 @@
       "名义 GDP：国家统计局现价当季值，同比按四个季度前同季计算。",
       "一年期 LPR：中国货币网。",
       "10 年国债：中债国债收益率曲线。",
-      "工业企业利润：统计局这次没有取到。",
+      "工业企业利润：国家统计局利润总额累计增长。",
       "存款准备金率：没有稳定的央行开放接口，仍用东方财富整理的调整记录。",
       "信贷：东方财富只有新增人民币贷款，没有社融存量同比。这里用新增贷款 12 个月滚动同比。",
       "两融只有沪市，深市这次没有取到。"
@@ -979,22 +979,25 @@
       "value": 9.0
     },
     "cn_10y": {
-      "date": "2026-12-21",
-      "value": 1.515
+      "date": "2026-12-22",
+      "value": 1.5207
     },
     "credit_yoy": {
       "date": "2026-11",
       "value": -24.1396
     },
-    "industrial_profit_yoy": null,
+    "industrial_profit_yoy": {
+      "date": "2026-10",
+      "value": 16.0
+    },
     "margin_balance": {
-      "date": "2026-12-21",
-      "value": 1156648561287.0
+      "date": "2026-12-22",
+      "value": 1151441495267.0
     },
     "north_money": null,
     "gc001": {
-      "date": "2026-12-22",
-      "value": 1.13
+      "date": "2026-12-23",
+      "value": 1.465
     }
   }
 }
